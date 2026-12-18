@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Techcrush Assignment Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <span class="badge">Student Portal</span>
+            <h1>Welcome to Techcrush Assignment Page</h1>
+        </header>
+
+        <div class="notice">
+            <strong>Grading Policy:</strong> Kindly note that your assignment will be graded based on the depth of your work. Make sure you follow the guidelines for submission.
+        </div>
+
+        <div class="guidelines">
+            <h3>Submission Guidelines:</h3>
+            <ul>
+                <li>Ensure your GitHub repository is set to <strong>Public</strong>.</li>
+                <li>Include a clear <code>README.md</code> explaining your VM deployment steps.</li>
+                <li>Double-check all fields before clicking submit.</li>
+            </ul>
+        </div>
+
+        <form action="/submit" method="POST" class="submission-form">
+            <div class="form-row">
+                <div class="form-column">
+                    <label for="name">Candidate Full Name</label>
+                    <input type="text" id="name" name="name" placeholder="e.g., Adewale Johnson" required>
+                </div>
+
+                <div class="form-column">
+                    <label for="course">Course / Track</label>
+                    <select id="course" name="course" required>
+                        <option value="" disabled selected>Select your track</option>
+                        <option value="Cloud & DevOps Engineering">Cloud & DevOps Engineering</option>
+                        <option value="Backend Development">Backend Development</option>
+                        <option value="Frontend Development">Frontend Development</option>
+                        <option value="Data Analytics">Data Analytics</option>
+                        <option value="Cybersecurity">Cybersecurity</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-column">
+                    <label for="repo">GitHub Repository Link</label>
+                    <input type="url" id="repo" name="repo" placeholder="https://github.com" required>
+                </div>
+
+                <div class="form-column">
+                    <label for="date">Date of Submission</label>
+                    <input type="date" id="date" name="date" required>
+                </div>
+            </div>
+
+            <div class="form-column">
+                <label for="notes">Implementation Summary (Optional)</label>
+                <textarea id="notes" name="notes" rows="3" placeholder="Briefly describe what you built and how you deployed it..."></textarea>
+            </div>
+
+            <button type="submit">Submit Assignment</button>
+        </form>
+    </div>
+</body>
+</html>
